@@ -1,0 +1,27 @@
+# local machine SDK path (never commit)
+local.properties
+
+# Gradle
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Signing material - never commit
+*.jks
+*.keystore
+keystore.properties
+signing/
+
+# Local release artifacts
+dist/
